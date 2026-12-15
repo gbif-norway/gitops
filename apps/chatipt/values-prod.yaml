@@ -14,7 +14,7 @@ backEnd:
   strategyType: Recreate
   image:
     repository: gbifnorway/chatipt-back-end
-    tag: sha-a5bae782206a3040daba5390a8611f065fad124c
+    tag: sha-186acc47953c9aead36b13739a69074349d6e49a
     pullPolicy: Always
   imagePullSecrets: []
   podAnnotations: {}
@@ -88,7 +88,7 @@ frontEnd:
   strategyType: RollingUpdate
   image:
     repository: gbifnorway/chatipt-front-end
-    tag: sha-a5bae782206a3040daba5390a8611f065fad124c
+    tag: sha-186acc47953c9aead36b13739a69074349d6e49a
     pullPolicy: Always
   imagePullSecrets: []
   podAnnotations: {}
